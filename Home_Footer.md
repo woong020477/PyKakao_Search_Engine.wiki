@@ -1,1 +1,0 @@
-[Home으로 이동]https://github.com/WoongJiKang/PyKakao_Search_Engine/wiki
